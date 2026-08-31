@@ -1,6 +1,6 @@
 # gvo-skills-mcp
 
-Cloudflare Worker that exposes the `gvo-skills` GitHub repo as an MCP server over HTTP. Designed to replace the VPS-hosted `from-desktop` MCP that the `gvo-router` skill expects in `claude.ai` cloud sessions.
+Cloudflare Worker that exposes the `gvo-skills` GitHub repo as an MCP server over HTTP. Gives `gvo-router` a dedicated, always-on source for the skill library in `claude.ai` cloud sessions, so the router no longer depends on the separate `from-desktop` connector for that job. `from-desktop` is still active and is NOT VPS-hosted — it serves the live working tree from Lando's own machine, and is therefore only reachable while that machine is awake.
 
 | | |
 |---|---|
