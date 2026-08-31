@@ -187,10 +187,11 @@ Active project aliases under `/home/lando555/<name>` (Lando names projects, not
 paths — use this table to resolve a spoken name to a path):
 
 gvo-skills · codebase-mcp-server · cycleCRM · portfolio · damagesuite ·
-root-router · southern-roots-model · gaskit · crm-demo · PurfPulse · DocuDamage ·
-kc-cogs · scorecard-app · gaskit-design-system · VoxFiles · gsplat · rb-sampler ·
-kc-hiring · KC-Rev-Menu · trivia-host · gsplat-gate · skill-evolution · MTD2026 ·
-room-render · agentsys · app-web
+root-router · southern-roots-model · gaskit · crm-demo · PurfPulse ·
+DocuDamage · scorecard-app · kc-cogs · gaskit-design-system · VoxFiles ·
+gsplat · rb-sampler · KC-Rev-Menu · gsplat-gate · skill-evolution ·
+room-render · agentsys · app-web · DAP-review · smokescan · LeadFlare ·
+gvo-website · caterpillar-ranch · ruth-ai
 
 Repos and aliases change — `codebase_list_allowed_roots` is the source of truth;
 treat this table as a shortcut, not gospel.
