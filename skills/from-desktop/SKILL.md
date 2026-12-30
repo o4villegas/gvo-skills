@@ -3,8 +3,8 @@ name: from-desktop
 description: >-
   Codebase access bridge to Lando's live development machine. Use whenever a
   claude.ai task needs to read, search, or reason over his actual repos —
-  PurfPulse, DocuDamage, cycleCRM, gvo-skills, service-planner, scorecard-app,
-  room-render — and everything else under /home/lando555, or run commands on
+  PurfPulse, DocuDamage, cycleCRM, gvo-skills, service-planner, scorecard-app
+  — and everything else under /home/lando555, or run commands on
   that machine. Serves the LIVE filesystem, uncommitted changes included,
   which is what makes it different from the gvo-skills MCP Worker (that one
   only sees what has been pushed to GitHub). Trigger on "from-desktop", "read
@@ -189,9 +189,8 @@ paths — use this table to resolve a spoken name to a path):
 gvo-skills · codebase-mcp-server · cycleCRM · portfolio · damagesuite ·
 root-router · southern-roots-model · gaskit · crm-demo · PurfPulse ·
 DocuDamage · scorecard-app · kc-cogs · gaskit-design-system · VoxFiles ·
-gsplat · rb-sampler · KC-Rev-Menu · gsplat-gate · skill-evolution ·
-room-render · agentsys · app-web · DAP-review · smokescan · LeadFlare ·
-gvo-website · caterpillar-ranch · ruth-ai
+gsplat · rb-sampler · KC-Rev-Menu · agentsys · app-web · LeadFlare ·
+caterpillar-ranch · ruth-ai
 
 Repos and aliases change — `codebase_list_allowed_roots` is the source of truth;
 treat this table as a shortcut, not gospel.
