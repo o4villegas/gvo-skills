@@ -168,15 +168,18 @@ in the conversation.
 
 ## Reachable roots and project aliases
 
-Only four roots are served — this was deliberately narrowed so a leaked address
-can't expose personal files:
+Only one root is in use — the allow-list was deliberately narrowed so a leaked
+address can't expose personal files:
 
-- **`/home/lando555`** — all repos and working trees (~100 entries; most of the
-  root is loose one-off shell scripts, not projects — use the alias table below
-  rather than browsing blind)
-- **`/mnt/c/service-planner`** — ServPulse 1.0 / COGS Pulse reference
-- **`/mnt/c/Users/Lando/KC`** and **`/mnt/c/Users/Lando/KC-Tampa`** — KC business
-  data (menus, staffing plans, Toast exports)
+- **`/home/lando555`** — all repos and working trees (most of the root is loose
+  one-off shell scripts, not projects — use the alias table below rather than
+  browsing blind)
+
+The allow-list still names three Windows folders it used to serve
+(`/mnt/c/service-planner`, `/mnt/c/Users/Lando/KC`,
+`/mnt/c/Users/Lando/KC-Tampa`). Those projects were retired in the 2026-12-30
+cleanup, so `codebase_list_allowed_roots` may still print them: treat them as
+leftovers, not sources, and expect "not found" there.
 
 Everything else under the Windows user folder — Documents, Pictures, Downloads,
 Google Drive, browser and registry files — is intentionally blocked and returns
@@ -252,7 +255,7 @@ the repo moved, or the file genuinely doesn't exist — re-check with
 ## Integration with other skills
 
 From-desktop is the **data layer** for codebase-aware skills (`from-prompter`,
-`kc-pulse`, `ux-diagnostic`, and friends):
+`ux-diagnostic`, and friends):
 
 1. **Check connectivity FIRST** — `codebase_list_allowed_roots` before starting
    the parent skill's workflow, so a dead bridge surfaces before an interview,
@@ -264,5 +267,4 @@ From-desktop is the **data layer** for codebase-aware skills (`from-prompter`,
 | Skill | What to read via from-desktop |
 |-------|-------------------------------|
 | `from-prompter` | Structure, CLAUDE.md, package.json, then files matching the prompt intent |
-| `kc-pulse` | `/home/lando555/PurfPulse` — schema files, routes, D1 bindings (service-planner is the 1.0 reference) |
 | `ux-diagnostic` | UI component dirs, routes, stylesheets, layout components |
